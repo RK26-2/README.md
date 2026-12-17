@@ -19,7 +19,7 @@ In these labs, I demonstrated hands-on proficiency in security configurations an
 ### 2. Network Security & Monitoring
 * **Objective:** (My objectives here are to capture the network using Wireshark, check any open ports, perform packet analysis, play a role as security manager to secure the company network, and secure Wi-Fi).
 * **Proof:** [View Snapshots](./Lab-works)
-### More Hands-on Labs are here: [git-repo](./repos)
+### More Hands-on Labs are here: [git-repo](repos)
 ---
 
 ## 👨‍💻 Technical Skills
